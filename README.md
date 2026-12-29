@@ -1,2 +1,3 @@
 # Basics
-Basic Data Structures and Algorithms
+Good pages: 
+https://study-platform.me/
